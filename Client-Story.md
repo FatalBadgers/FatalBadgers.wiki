@@ -11,3 +11,5 @@ Client can:
 * choose one worker for job
 * see previous job postings/contracts
 * review a worker that they have hired
+
+Enhancements:

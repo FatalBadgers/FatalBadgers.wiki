@@ -1,6 +1,7 @@
 # JSON Web Tokens
 
 ## Introduction
+Why do we use Tokens?
 
 ## Cookies vs Tokens
 ![](https://raw.githubusercontent.com/FatalBadgers/Documentation/master/cookie-token-auth.png)

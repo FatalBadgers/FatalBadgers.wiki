@@ -2,7 +2,6 @@
 
 ## Developments
 * Git Workflow
-* 
 
 ## Information
 

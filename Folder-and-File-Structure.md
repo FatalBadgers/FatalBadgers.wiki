@@ -2,7 +2,7 @@ Use the yo commands detailed [here](https://github.com/DaftMonk/generator-angula
 ).
 At the moment, the client-side folder structure should look like:
 
-client
+## client
 * app
   * about (displays info about our product and service)
   * account (anything that would need hashing/salting)

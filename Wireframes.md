@@ -1,9 +1,9 @@
-Wireframes for screens
+#Wireframes for screens
 
-Please go to this site for our wireframe.
+Please go to [this site](https://gomockingbird.com/mockingbird/#naka73z) for our wireframe.
 
-https://gomockingbird.com/mockingbird/#naka73z
+You can edit the file using the following credentials:
+* Password: 'helloworld'
+* Email: 'yfan89@gmail.com'
 
-To make changes, the password is helloworld. Email is yfan89@gmail.com.
-
-Please let everyone know you're making a change before making a change.
+Please let other contributors know you're making a change before editing anything.

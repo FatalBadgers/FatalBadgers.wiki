@@ -1,7 +1,10 @@
-## Create the database
+### Create the database in
+```SQL
+$ mysql -u root
+> create database ihammer;
+```
 
-
-## If needed, you can reset your root password
+### If needed, you can reset your root password
 Stop the database
 ```SQL
 $ mysql.server stop

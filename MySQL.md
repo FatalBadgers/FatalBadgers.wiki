@@ -7,12 +7,12 @@
 $ mysql.server stop
 ```
 
-1. Start a server instance
+2. Start a server instance
 ```SQL
 $ mysqld --skip-grant-tables
 ```
 
-1. Then run the following statements
+3. Then run the following statements
 ```SQL
 $ mysql -u root mysql
 ```
@@ -23,12 +23,12 @@ $mysql> UPDATE user SET Password=PASSWORD('your_password') where USER='root';
 $mysql> FLUSH PRIVILEGES;
 ```
 
-1. Restart the instance
+4. Restart the instance
 ```SQL
 $ /etc/init.d/mysql restart
 ```
 
-1. You should be able to connect with your new password.
+5. You should be able to connect with your new password.
 ```SQL
 $ mysql -u root -p
 ```

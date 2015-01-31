@@ -3,7 +3,7 @@
 
 ## If needed, you can reset your root password
 1. Stop the database
-   ` $ mysql.server stop`
+` $ mysql.server stop`
 
 1. Start a server instance
      `$ mysqld --skip-grant-tables`

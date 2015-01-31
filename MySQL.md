@@ -3,10 +3,14 @@
 
 ## If needed, you can reset your root password
 1. Stop the database
-```$ mysql.server stop```
+```SQL
+$ mysql.server stop
+```
 
 1. Start a server instance
-```$ mysqld --skip-grant-tables```
+```SQL
+$ mysqld --skip-grant-tables
+```
 
 1. Then run the following statements
 ```$ mysql -u root mysql```

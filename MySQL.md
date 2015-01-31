@@ -2,17 +2,17 @@
 
 
 ## If needed, you can reset your root password
-1. Stop the database
+Stop the database
 ```SQL
 $ mysql.server stop
 ```
 
-2. Start a server instance
+Start a server instance
 ```SQL
 $ mysqld --skip-grant-tables
 ```
 
-3. Then run the following statements
+Then run the following statements
 ```SQL
 $ mysql -u root mysql
 ```
@@ -23,12 +23,12 @@ $mysql> UPDATE user SET Password=PASSWORD('your_password') where USER='root';
 $mysql> FLUSH PRIVILEGES;
 ```
 
-4. Restart the instance
+Restart the instance
 ```SQL
 $ /etc/init.d/mysql restart
 ```
 
-5. You should be able to connect with your new password.
+You should be able to connect with your new password.
 ```SQL
 $ mysql -u root -p
 ```

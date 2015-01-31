@@ -1,4 +1,4 @@
-### Create the database in
+### Creating the MySQL database
 ```SQL
 $ mysql -u root
 > create database ihammer;

@@ -59,6 +59,18 @@ var Task = sequelize.define('Task', {
 Project.hasMany(Task);
 ```
 
+### Sequelize models
+The app interacts with the MySQL database through Controllers.
+Three have been created and can be found in:
+* server
+  * models
+    * index.js (creates the database and tables inside)
+  * user
+    * userController (contains functions for both Workers and Clients)
+  * worker
+    * workerController (contains functions specific to Workers)
+  * contract
+    * contractController
 
 ### Resources
 Please note the Sequelize documentation isn't complete

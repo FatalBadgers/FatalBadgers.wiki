@@ -38,3 +38,29 @@ $ mysql -u root -p
 ```
 Enter password: your_password
 ```
+
+## Sequelize
+
+We interact with the database using Sequelize as the library provide a convenient Mongoose-like environment.
+
+### Setting up a database with Sequelize
+
+```Javascript
+var sequelize = new Sequelize('database', 'username'[, 'password'])
+var Project = sequelize.define('Project', {
+title:       Sequelize.STRING,
+description: Sequelize.TEXT
+});
+var Task = sequelize.define('Task', {
+title:       Sequelize.STRING,
+description: Sequelize.TEXT,
+deadline:    Sequelize.DATE
+});
+Project.hasMany(Task);
+```
+
+
+### Resources
+Please note the Sequelize documentation isn't complete
+* [Sequelize](http://sequelizejs.com/articles/getting-started#introduction)
+* [Sequelize in Practice](http://architects.dzone.com/articles/sequelize-javascript-orm)

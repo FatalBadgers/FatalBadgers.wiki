@@ -2,7 +2,7 @@ Use the yo commands detailed [here](https://github.com/DaftMonk/generator-angula
 ).
 At the moment, the client-side folder structure should look like:
 
-## client
+## Client
 * app
   * about (displays info about our product and service)
   * account (anything that would need hashing/salting)
@@ -34,3 +34,15 @@ At the moment, the client-side folder structure should look like:
   * footer (basic footer, disclosures, etc.)
   * job listing preview (boxes that display a summary of a job posts info)
   * worker preview (boxes that display a summary of a worker's info)
+
+## server
+* api / mocks (has mocksController and mocksRoute to test with dummy data)
+* aws (connect to the AWS API)
+* components / errors
+* config
+  * environment (test, development, staging, production)
+* contract (has contractController and contractRoute)
+* models (the Schema is defined and tested in here)
+* user (has userController and UserRoute)
+* views (contains the 404.html)
+* worker (has workerController and workerRoute)

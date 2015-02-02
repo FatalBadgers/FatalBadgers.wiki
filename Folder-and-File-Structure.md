@@ -1,4 +1,4 @@
-Use the yo commands detailed [here]https://github.com/DaftMonk/generator-angular-fullstack#angularjs-full-stack-generator--).
+Use the yo commands detailed [here](https://github.com/DaftMonk/generator-angular-fullstack#angularjs-full-stack-generator--).
 The client and server-side folder structure should looks like the following:
 
 ## client

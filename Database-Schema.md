@@ -4,8 +4,6 @@ See [_server/schema.sql_](https://github.com/FatalBadgers/FatalBadgers/blob/dev/
 
 For ```jobs.state```, possible values are:
 
-1. open
-
-1. in_progress
-
-1. complete
+    1. open
+    1. in_progress
+    1. complete

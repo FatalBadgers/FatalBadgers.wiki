@@ -1,15 +1,13 @@
 Client can:
 
-* log-in
-* sign-up
-* log-out
-* search for workers
-* contact worker
-* see worker summary/profile
-* create job posting/contract
-* see replies from workers for job
-* choose one worker for job
-* see previous job postings/contracts
-* review a worker that they have hired
-
-Enhancements:
+* Log-in
+* Sign-up
+* Log-out
+* Search for workers
+* Contact worker
+* See worker summary/profile
+* Create job posting/contract
+* See replies from workers for job
+* Choose one worker for job
+* See previous job postings/contracts
+* Review a worker that they have hired

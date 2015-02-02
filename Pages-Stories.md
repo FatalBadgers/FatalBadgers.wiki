@@ -1,4 +1,6 @@
-## Client can:
+The following lists detail the different access options Clients or Workers can have.
+
+## Clients
 
 * Log-in
 * Sign-up
@@ -12,7 +14,7 @@
 * See previous job postings/contracts
 * Review a worker that they have hired
 
-## Worker can:
+## Workers
 
 * Log-in
 * Sign-up

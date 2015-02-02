@@ -1,17 +1,15 @@
 Worker can:
 
-* log-in
-* sign-up
-* log-out
-* search for contracts
-* contact client
-* see client summary/profile
-* see contract summary/profile
-* create profile
-* change profile information
-* reply to a job
-* see previous jobs worked
-* agree to take on a project once selected by a client
-* review a client that has hired them
-
-Enhancements:
+* Log-in
+* Sign-up
+* Log-out
+* Search for contracts
+* Contact client
+* See client summary/profile
+* See contract summary/profile
+* Create profile
+* Change profile information
+* Reply to a job
+* See previous jobs worked
+* Agree to take on a project once selected by a client
+* Review a client that has hired them

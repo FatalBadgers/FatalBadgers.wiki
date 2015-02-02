@@ -7,3 +7,5 @@ For a clear view of further development you can [check our Waffle.io board](http
 * Allow in-app messaging
 
 * Payment area
+
+* Mobile Deployments

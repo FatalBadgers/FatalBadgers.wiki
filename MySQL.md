@@ -48,13 +48,13 @@ We interact with the database using Sequelize as the library provide a convenien
 ```Javascript
 var sequelize = new Sequelize('database', 'username'[, 'password'])
 var Project = sequelize.define('Project', {
-title:       Sequelize.STRING,
-description: Sequelize.TEXT
+  title:       Sequelize.STRING,
+  description: Sequelize.TEXT
 });
 var Task = sequelize.define('Task', {
-title:       Sequelize.STRING,
-description: Sequelize.TEXT,
-deadline:    Sequelize.DATE
+  title:       Sequelize.STRING,
+  description: Sequelize.TEXT,
+  deadline:    Sequelize.DATE
 });
 Project.hasMany(Task);
 ```

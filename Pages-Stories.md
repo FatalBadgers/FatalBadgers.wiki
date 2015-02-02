@@ -1,3 +1,17 @@
+## Client can:
+
+* Log-in
+* Sign-up
+* Log-out
+* Search for workers
+* Contact worker
+* See worker summary/profile
+* Create job posting/contract
+* See replies from workers for job
+* Choose one worker for job
+* See previous job postings/contracts
+* Review a worker that they have hired
+
 ## Worker can:
 
 * Log-in
@@ -13,5 +27,3 @@
 * See previous jobs worked
 * Agree to take on a project once selected by a client
 * Review a client that has hired them
-
-## Client can:

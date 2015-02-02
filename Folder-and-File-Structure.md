@@ -9,19 +9,22 @@ The client and server-side folder structure should looks like the following:
     * sign up (for creating a client or worker account, required fields depend on client/worker)
     * client account settings (change password... or other account info)
     * worker account settings (change password, skills, etc.)
-  * home (primary displayed page when a user is logged in)
-    * worker (display info pertinent to workers)
-    * client (display info pertinent to clients)
+  * dashboard
+    * controller
+    * testing the controller
+    * css
+    * single dashboard start
   * job posting
     * view (displays details of a job posting, owners can edit if not accepted)
     * create/edit (client can create/edit a job posting)
   * main ('main', not logged in, already there)
+  * photo upload (library for photo upload, includes tests)
   * public profile
     * worker (public page with info about a worker - and history)
     * client (public page with info about a client - and history)
-  * search
-    * worker (allows workers to search for jobs)
-    * client (allows clients to search for workers)
+  * search (allows workers and clients to search for jobs)
+  * star-rating (can rate both clients and workers after a job is done)
+  * third-party (includes libraries to connect to AWS and to convert XML to JSON)
 
 * assets
   * images

@@ -1,4 +1,4 @@
-For a clear view of further development you can [check our Waffle.io board](https://waffle.io/fatalbadgers/fatalbadgers).
+### For a clear view of further development you can [check our Waffle.io board](https://waffle.io/fatalbadgers/fatalbadgers).
 
 * Alerts to notify of success or error using Bootstrap Alerts
 

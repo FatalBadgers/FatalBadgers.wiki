@@ -7,6 +7,8 @@ The following lists detail the different access options Clients or Workers can h
 * Log-out
 * Search for workers
 * Contact worker
+
+To do:
 * See worker summary/profile
 * Create job posting/contract
 * See replies from workers for job
@@ -19,12 +21,14 @@ The following lists detail the different access options Clients or Workers can h
 * Log-in
 * Sign-up
 * Log-out
-* Search for contracts
-* Contact client
 * See client summary/profile
-* See contract summary/profile
 * Create profile
 * Change profile information
+
+To do:
+* Search for contracts
+* See contract summary/profile
+* Contact client
 * Reply to a job
 * See previous jobs worked
 * Agree to take on a project once selected by a client
